@@ -1,0 +1,5 @@
+id,name,password,role
+1,Admin,Admin,manager
+2,Staff,Staff,employee
+1,Admin,Admin,manager
+2,Staff,Staff,employee
